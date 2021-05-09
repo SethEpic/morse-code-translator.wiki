@@ -7,7 +7,7 @@ The [word separator]() and [letter separator]() can be configured to any charact
 Only one instance of this class is allowed.
 To use this class use the [getInstance()](##getInstance()) method.
 
-This class is completely optional if you do not set any values the default values will be used.
+This class is completely optional if you do not set any of the separators the default separator values will be used.
 
 ## Default separators
 Default word separator = "  " -> (2 spaces)
