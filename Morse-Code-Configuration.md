@@ -4,7 +4,7 @@ This is an optional configuration class used to configure the [Morse Code Transl
 The [word separator]() and [letter separator]() can be configured to any character of your choosing. They both cannot be the same character. They will be used to separate words and letters when [converting text to Morse code]()
 
 ## How to use MorseCodeConfig class
-Only one instance of this class is allowed to use this class use the [getInstance()](./MorseCodeConfig#getInstance) method.
+Only one instance of this class is allowed to use this class use the [getInstance()](./Morse Code Configuration#getInstance) method.
 
 This class is completely optional if you do not set any of the separators the default separator values will be used.
 
@@ -27,7 +27,7 @@ Example 2:
 ```
 
 ## setWordSeparator
-This method sets the word separator. To call this method you must first call the [getInstance()](./MorseCodeConfig#getInstance) method.
+This method sets the word separator. To call this method you must first call the [getInstance()](./Morse Code Configuration#getInstance) method.
  If you do not set one the default word separator will be used. setWordSeparator(String wordSeparator) required a parameter of a string,
  if the string is invalid such as null or empty the Validation Service will throw a [MorseCodeException]()
 
