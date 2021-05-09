@@ -1,4 +1,4 @@
-<h1>Morse Code Config Class</h1>
+# Morse Code Config Class
 This is an optional configuration class used to configure the [Morse Code Translator]()
 
 The [word separator]() and [letter separator]() can be configured to any character of your choosing. They both cannot be the same character. They will be used to separate words and letters when [converting text to Morse code]()
