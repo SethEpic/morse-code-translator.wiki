@@ -13,7 +13,7 @@ Default word separator = "  " -> (2 spaces)
 <br>
 Default letter separator = " " -> (1 space)
 
-# getInstance
+## getInstance
 Example 1:
 ```java
     MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
