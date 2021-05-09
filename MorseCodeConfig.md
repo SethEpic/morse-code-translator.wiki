@@ -5,7 +5,7 @@ The [word separator]() and [letter separator]() can be configured to any charact
 
 ## How to use MorseCodeConfig class
 Only one instance of this class is allowed.
-To use this class use the [getInstance()](#getInstance()) method.
+To use this class use the [getInstance()](##getInstance()) method.
 
 This class is completely optional if you do not set any values the default values will be used.
 
