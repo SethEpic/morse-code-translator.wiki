@@ -36,8 +36,8 @@ public final void setWordSeparator(String wordSeparator);
 ```
 
 ## setLetterSeparator
-This method sets the word separator. To call this method you must first call the [getInstance()](./Morse-Code-Configuration#getInstance) method.
- If you do not set one the default word separator will be used. setLetterSeparator(String letterSeparator) required a parameter of a string,
+This method sets the letter separator. To call this method you must first call the [getInstance()](./Morse-Code-Configuration#getInstance) method.
+ If you do not set one the default letter separator will be used. setLetterSeparator(String letterSeparator) required a parameter of a string,
  if the string is invalid, [see here for invalid separators](), the [Validation Service]() will throw a [MorseCodeException]()
 
 ```java
