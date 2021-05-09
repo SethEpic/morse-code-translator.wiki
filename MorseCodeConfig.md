@@ -25,3 +25,12 @@ Example 2:
     MorseCodeConfig.getInstance().setWordSeparator("^");
     MorseCodeConfig.getInstance().setLetterSeparator("3");
 ```
+
+## setWordSeparator
+This method sets the word separator. To call this method you must first call the [getInstance()](./MorseCodeConfig#getInstance) method.
+ If you do not set one the default word separator will be used. setWordSeparator(String wordSeparator) required a parameter of a string,
+ if the string is invalid such as null or empty the Validation Service will throw a [MorseCodeException]()
+
+```java
+public final void setLetterSeparator(String letterSeparator);
+```
