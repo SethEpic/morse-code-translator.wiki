@@ -4,7 +4,7 @@ This is an optional configuration class used to configure the [Morse Code Transl
 The [word separator]() and [letter separator]() can be configured to any character of your choosing. They both cannot be the same character. They will be used to separate words and letters when [converting text to Morse code]()
 
 ## How to use MorseCodeConfig class
-Only one instance of this class is allowed to use this class use the [getInstance()](#getInstance()) method.
+Only one instance of this class is allowed to use this class use the [getInstance()](./MorseCodeConfig#getInstance()) method.
 
 This class is completely optional if you do not set any of the separators the default separator values will be used.
 
