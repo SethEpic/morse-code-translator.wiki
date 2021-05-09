@@ -2,10 +2,22 @@
 This is a custom exception used if the Validation fails on the Morse code to text, text to Morse Code, or setting the word or letter separators.
 This exception has a method for getting the [error messages](#Getting-error-messages). Possible [exception messages](#Exception-Messages)
 
+## Catching the MorseCodeException
+```java
+public void CatchException() {
+    try {
+    // Converting or validation and exception is thrown
+    } catch (MorseCodeException e) {
+        System.out.println(e.getErrrorMessage());
+    }
+}
+```
+
 ## Getting error messages
 ```java
 public String getErrorMessage();
 ```
+
 ## Exception Messages
 ExceptionMessages for the [Morse Code Exception](#MorseCodeException)
 
