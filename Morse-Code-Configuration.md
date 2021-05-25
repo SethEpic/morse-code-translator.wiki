@@ -3,7 +3,7 @@ public final class MorseCodeConfig
 ```
 This is an optional configuration class used to configure the [Morse Code Translator]()
 
-The [word separator]() and [letter separator]() can be configured. They both cannot be the same character and they cannot be null or an empty string. The default letter separator is 1 space and the default word separator is 2 spaces. You can use the [THIN_SPACE](.\Morse-Code-Configuration#THIN_SPACE) or [HAIR_SPACE](.\Morse-Code-Configuration#HAIR_SPACE) to get them much smaller. They will be used to separate words and letters when [converting text to Morse code]()
+The [word separator]() and [letter separator]() can be configured. They both cannot be the same character and they cannot be null or an empty string. The default letter separator is 1 space and the default word separator is 2 spaces. You can use the [THIN_SPACE](.\Morse-Code-Configuration#THIN_SPACE) or [HAIR_SPACE](.\Morse-Code-Configuration#HAIR_SPACE) to get them much smaller. They will be used for the [Morse Code Converter]()
 
 ## How to use MorseCodeConfig class
 Only one instance of this class is allowed to use this class use the [getInstance()](./Morse-Code-Configuration#getInstance) method.
