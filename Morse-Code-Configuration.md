@@ -11,9 +11,9 @@ Only one instance of this class is allowed to use this class use the [getInstanc
 This class is completely optional if you do not set any of the separators the default values will be used.
 
 ## Default separators
-Default word separator = "   " -> (2 spaces)
+`Default word separator = "  " -> (2 spaces)`
 <br>
-Default letter separator = " " -> (1 space)
+`Default letter separator = " " -> (1 space)`
 
 ## getInstance
 Example 1:
