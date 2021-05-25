@@ -19,10 +19,15 @@ Default letter separator = " " -> (1 space)
 Example 1:
 ```java
     MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
+```
+
+Example 2:
+```java
+    MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
     morseCodeConfig.setWordSeparator("^");
     morseCodeConfig.setLetterSeparator("3");
 ```
-Example 2:
+Example 3:
 ```java
     MorseCodeConfig.getInstance().setWordSeparator("^");
     MorseCodeConfig.getInstance().setLetterSeparator("3");
