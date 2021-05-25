@@ -18,19 +18,19 @@ Default letter separator = " " -> (1 space)
 ## getInstance
 Example 1:
 ```java
-    MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
+MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
 ```
 
 Example 2:
 ```java
-    MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
-    morseCodeConfig.setWordSeparator("^");
-    morseCodeConfig.setLetterSeparator("3");
+MorseCodeConfig morseCodeConfig = MorseCodeConfig.getInstance();
+morseCodeConfig.setWordSeparator("^");
+morseCodeConfig.setLetterSeparator("3");
 ```
 Example 3:
 ```java
-    MorseCodeConfig.getInstance().setWordSeparator("^");
-    MorseCodeConfig.getInstance().setLetterSeparator("3");
+MorseCodeConfig.getInstance().setWordSeparator("^");
+MorseCodeConfig.getInstance().setLetterSeparator("3");
 ```
 
 ## setWordSeparator
@@ -52,3 +52,15 @@ public final void setLetterSeparator(String setLetterSeparator);
 ```
 
 ## THIN_SPACE
+This value is used to get a thinner space
+
+```java
+public static final String THIN_SPACE;
+```
+
+## HAIR_SPACE
+This value is used to get an even thinner space than the [THIN_SPACE}(./Morse-Code-Configuration#THIN_SPACE)
+
+```java
+public static final String THIN_SPACE;
+```
