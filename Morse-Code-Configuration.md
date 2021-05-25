@@ -59,8 +59,8 @@ public static final String THIN_SPACE;
 ```
 
 ## HAIR_SPACE
-This value is used to get an even thinner space than the [THIN_SPACE}(./Morse-Code-Configuration#THIN_SPACE)
+This value is used to get an even thinner space than the [THIN_SPACE](./Morse-Code-Configuration#THIN_SPACE)
 
 ```java
-public static final String THIN_SPACE;
+public static final String HAIR_SPACE;
 ```
