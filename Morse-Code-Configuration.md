@@ -50,3 +50,5 @@ This method sets the letter separator. To call this method you must first call t
 ```java
 public final void setLetterSeparator(String setLetterSeparator);
 ```
+
+## THIN_SPACE
