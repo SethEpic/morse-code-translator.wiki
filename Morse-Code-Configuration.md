@@ -1,9 +1,9 @@
 ```java
 public final class MorseCodeConfig
 ```
-This is an optional configuration class used to configure the [Morse Code Translator]()
+This is an optional configuration class used to configure the [Morse Code Converter]()
 
-The [word separator]() and [letter separator]() can be configured check the [default values](.\Morse-Code-Configuration#default-separators). They both cannot be the same character and they cannot be null or an empty string. You can use the [THIN_SPACE](.\Morse-Code-Configuration#THIN_SPACE) or [HAIR_SPACE](.\Morse-Code-Configuration#HAIR_SPACE) to get them much smaller. They will be used for the [Morse Code Converter]()
+The [word separator]() and [letter separator]() can be configured. They both cannot be the same character and they cannot be null or an empty string. You can also configure the [Morse Code Language]() You can use the [THIN_SPACE](.\Morse-Code-Configuration#THIN_SPACE) or [HAIR_SPACE](.\Morse-Code-Configuration#HAIR_SPACE) to get them much smaller. They will be used for the [Morse Code Converter]()
 
 ## How to use MorseCodeConfig class
 Only one instance of this class is allowed to use this class use the [getInstance()](./Morse-Code-Configuration#getInstance) method.
