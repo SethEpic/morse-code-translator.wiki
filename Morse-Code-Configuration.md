@@ -11,11 +11,11 @@ Only one instance of this class is allowed to use this class use the [getInstanc
 This class is completely optional if you do not set any of the separators the default values will be used.
 
 ## Default config values
-`Default word separator = "  " -> (2 spaces)`
+Default word separator = "  " -> (2 spaces)
 <br>
-`Default letter separator = " " -> (1 space)`
+Default letter separator = " " -> (1 space)
 <br>
-`Default Morse Code language = [International]()`
+Default Morse Code language = [International]()
 
 ## getInstance
 Example 1:
