@@ -3,7 +3,7 @@ public final class MorseCodeConfig
 ```
 This is an optional configuration class used to configure the [Morse Code Converter]()
 
-The [word separator]() and [letter separator]() can be configured. They both cannot be the same character and they cannot be null or an empty string. If you want thinner spaces than the normal space bar check the [spaces](./Morse-Code-Configuration#Spaces#THIN_SPACE). You can also configure the [Morse Code Language]() either by using [International} or [American] Morse Code
+The [word separator]() and [letter separator]() can be configured. They both cannot be the same character and they cannot be null or an empty string. If you want thinner spaces than the normal space bar check the [spaces](./Morse-Code-Configuration#Spaces#THIN_SPACE) You can also configure the [Morse Code Language]() either by using [International} or [American] Morse Code
 
 ## How to use MorseCodeConfig class
 Only one instance of this class is allowed to use this class use the [getInstance()](./Morse-Code-Configuration#getInstance) method.
