@@ -51,7 +51,7 @@ This method sets the letter separator. To call this method you must first call t
 public final void setLetterSeparator(String setLetterSeparator);
 ```
 
-##THIN_SPACE
+#THIN_SPACE
 This value is used to get a thinner space
 
 ```java
