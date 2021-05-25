@@ -14,6 +14,8 @@ This class is completely optional if you do not set any of the separators the de
 `Default word separator = "  " -> (2 spaces)`
 <br>
 `Default letter separator = " " -> (1 space)`
+<br>
+`Default Morse Code language = [International]()`
 
 ## getInstance
 Example 1:
