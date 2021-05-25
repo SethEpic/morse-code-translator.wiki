@@ -51,16 +51,26 @@ This method sets the letter separator. To call this method you must first call t
 public final void setLetterSeparator(String setLetterSeparator);
 ```
 
-## THIN_SPACE
+## Spaces
+### THIN_SPACE
 This value is used to get a thinner space
-
 ```java
 public static final String THIN_SPACE;
 ```
 
-## HAIR_SPACE
+Example:
+```java
+MorseCodeConfig.getInstance().setLetterSeparator(MorseCodeConfig.THIN_SPACE);
+```
+
+### HAIR_SPACE
 This value is used to get an even thinner space than the [THIN_SPACE](./Morse-Code-Configuration#THIN_SPACE)
 
 ```java
 public static final String HAIR_SPACE;
+```
+
+Example:
+```java
+MorseCodeConfig.getInstance().setLetterSeparator(MorseCodeConfig.HAIR_SPACE);
 ```
