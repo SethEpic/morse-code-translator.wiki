@@ -8,7 +8,7 @@ The [word separator]() and [letter separator]() can be configured. They both can
 ## How to use MorseCodeConfig class
 Only one instance of this class is allowed to use this class use the [getInstance()](./Morse-Code-Configuration#getInstance) method.
 
-This class is completely optional if you do not set any of the separators the default separator values will be used.
+This class is completely optional if you do not set any of the separators the default values will be used.
 
 ## Default separators
 Default word separator = "  " -> (2 spaces)
