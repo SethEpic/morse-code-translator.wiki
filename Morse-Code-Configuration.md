@@ -17,6 +17,10 @@ Default letter separator = " " -> (1 space)
 <br>
 Default Morse Code language = [International]()
 
+Note: 
+the default letter separator for american morse code is "   " -> (3 spaces)
+the default word separator for american morse code is "|"
+
 ## getInstance
 Example 1:
 ```java
