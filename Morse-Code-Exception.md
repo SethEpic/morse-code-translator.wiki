@@ -16,11 +16,6 @@ public void CatchException() {
 }
 ```
 
-## Getting error messages
-```java
-public String getErrorMessage();
-```
-
 ## Exception Messages
 ExceptionMessages for the [Morse Code Exception](#MorseCodeException)
 
